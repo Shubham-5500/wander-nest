@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WanderNest - Travel & Adventure</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="logo">✈️ WanderNest</div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#booking">Book Trip</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Home / Banner -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Explore. Dream. Travel.</h1>
+        <p>Discover beautiful places and create unforgettable memories.</p>
+        <a href="#destinations" class="button">Explore Destinations</a>
+      </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro">
+      <h2>Your Next Adventure Starts Here 🌍</h2>
+      <p>
+        Find exciting destinations, plan your journey and turn your travel
+        dreams into real experiences.
+      </p>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations">
+      <h2 class="section-title">Popular Destinations</h2>
+
+      <div class="trip-container">
+        <div class="trip-card">
+          <img
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+            alt="Mountain destination"
+          />
+          <h3>🏔️ Manali Escape</h3>
+          <p>Snowy mountains, peaceful valleys and exciting adventures.</p>
+          <h4>₹7,999</h4>
+          <a href="#booking" class="order-button">Book Now</a>
+        </div>
+
+        <div class="trip-card">
+          <img
+            src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80"
+            alt="Beach destination"
+          />
+          <h3>🏖️ Goa Getaway</h3>
+          <p>Relax by the beach, explore local culture and enjoy sunsets.</p>
+          <h4>₹6,499</h4>
+          <a href="#booking" class="order-button">Book Now</a>
+        </div>
+
+        <div class="trip-card">
+          <img
+            src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80"
+            alt="Bali destination"
+          />
+          <h3>🌴 Bali Adventure</h3>
+          <p>
+            Tropical landscapes, temples and unforgettable island experiences.
+          </p>
+          <h4>₹29,999</h4>
+          <a href="#booking" class="order-button">Book Now</a>
+        </div>
+
+        <div class="trip-card">
+          <img
+            src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80"
+            alt="Taj Mahal destination"
+          />
+          <h3>🕌 Agra Heritage</h3>
+          <p>Experience India's history, architecture and famous landmarks.</p>
+          <h4>₹3,999</h4>
+          <a href="#booking" class="order-button">Book Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image Mapping -->
+    <section class="map-section">
+      <h2 class="section-title">Explore Our Travel Map</h2>
+
+      <p>Click different areas of the image to explore our destinations.</p>
+
+      <img
+        class="map-image"
+        src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1200&q=80"
+        alt="Travel map"
+        usemap="#travelmap"
+      />
+
+      <map name="travelmap">
+        <area
+          shape="rect"
+          coords="0,0,300,330"
+          href="#destinations"
+          alt="Mountain destinations"
+        />
+
+        <area
+          shape="circle"
+          coords="600,165,120"
+          href="#destinations"
+          alt="Island destinations"
+        />
+
+        <area
+          shape="rect"
+          coords="700,0,900,330"
+          href="#destinations"
+          alt="Heritage destinations"
+        />
+      </map>
+
+      <div class="map-info">
+        <p>🟦 Rectangle → Mountain / Heritage Trips</p>
+        <p>🔵 Circle → Island Trips</p>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="booking" class="booking-section">
+      <h2 class="section-title">Plan Your Trip</h2>
+
+      <form onsubmit="bookTrip(event)">
+        <label>Name</label>
+        <input type="text" placeholder="Enter your name" required />
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required />
+
+        <label>Select Destination</label>
+        <select required>
+          <option value="">Select Destination</option>
+          <option>Manali Escape - ₹7,999</option>
+          <option>Goa Getaway - ₹6,499</option>
+          <option>Bali Adventure - ₹29,999</option>
+          <option>Agra Heritage - ₹3,999</option>
+        </select>
+
+        <label>Number of Travelers</label>
+        <input type="number" min="1" value="1" required />
+
+        <label>Travel Date</label>
+        <input type="date" required />
+
+        <label>Special Request</label>
+        <textarea
+          rows="4"
+          placeholder="Tell us about your travel preferences"
+        ></textarea>
+
+        <button type="submit">Request Trip ✈️</button>
+      </form>
+    </section>
+
+    <!-- Login -->
+    <section class="login-section">
+      <h2 class="section-title">Traveler Login</h2>
+
+      <form onsubmit="loginUser(event)">
+        <label>Username</label>
+        <input type="text" placeholder="Enter username" required />
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password" required />
+
+        <button type="submit">Login</button>
+      </form>
+    </section>
+
+    <!-- Hit Counter -->
+    <section class="hit-counter-section">
+      <h2 class="section-title">Website Visitor Counter</h2>
+
+      <div class="counter">
+        👥 Total Visits: <strong id="hitCount">0</strong>
+      </div>
+
+      <p>Every visit brings another traveler to WanderNest.</p>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <h2 class="section-title">About WanderNest</h2>
+      <p>
+        WanderNest is a simple travel website concept created for explorers who
+        want to discover destinations, compare trip ideas and plan their next
+        adventure.
+      </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <h2 class="section-title">Contact Us</h2>
+      <p>📍 Bhopal, Madhya Pradesh</p>
+      <p>📞 +91 98765 43210</p>
+      <p>📧 hello@wandernest.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 WanderNest | Travel Beyond Boundaries</p>
+    </footer>
+  </body>
+</html>
