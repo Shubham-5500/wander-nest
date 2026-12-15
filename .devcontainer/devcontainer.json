@@ -1,0 +1,12 @@
+{
+  "name": "WanderNest PHP + MariaDB",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/php:1": {
+      "version": "8.3",
+      "installComposer": false
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y mariadb-server mariadb-client php8.3-mysql",
+  "forwardPorts": [8000, 3306]
+}
